@@ -7,7 +7,7 @@ import net.minecraft.client.Minecraft;
 
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;
-import net.minecraft.client.interaction.ClientPlayerInteractionManager;
+import net.minecraft.client.interaction.SurvivalInteractionManager;
 import net.minecraft.world.World;
 import org.lwjgl.input.Keyboard;
 
@@ -24,8 +24,8 @@ public class GuiEnterSeed extends Screen {
 	public void init() {
 		Keyboard.enableRepeatEvents(true);
 		this.buttons.clear();
-		this.buttons.add(new ButtonWidgetThing(1, this.width / 2 - 100, this.height / 4 + 84, 100, 20, "Create World"));
-		this.buttons.add(new ButtonWidgetThing(2, this.width / 2, this.height / 4 + 84, 100, 20, "Cancel"));
+		this.buttons.add(new ButtonWidgetCustomSize(1, this.width / 2 - 100, this.height / 4 + 84, 100, 20, "Create World"));
+		this.buttons.add(new ButtonWidgetCustomSize(2, this.width / 2, this.height / 4 + 84, 100, 20, "Cancel"));
 		this.seedTextbox = new GuiTextField(this, this.textRenderer, this.width / 2 - 100, this.height / 16 + 84, 200, 20, "");
 	}
 
@@ -48,7 +48,7 @@ public class GuiEnterSeed extends Screen {
 			}
 
 			this.minecraft.openScreen((Screen)null);
-			this.minecraft.interactionManager = new ClientPlayerInteractionManager(this.minecraft);
+			this.minecraft.interactionManager = new SurvivalInteractionManager(this.minecraft);
 			this.startWorldWithCustomSeed("World" + this.world, j2);
 			this.minecraft.openScreen((Screen)null);
 		} else if(button.id == 2) {

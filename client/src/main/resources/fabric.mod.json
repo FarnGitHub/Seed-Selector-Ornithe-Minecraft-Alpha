@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "seed_selector",
-	"version": "client",
+	"version": "1.1",
 	"name": "Farn's Seed Selector Mod",
 	"description": "A Mod That Allowed you to select seed",
 	"authors": [
