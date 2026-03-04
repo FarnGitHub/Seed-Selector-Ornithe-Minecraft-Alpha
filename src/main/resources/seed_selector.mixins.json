@@ -4,8 +4,12 @@
 	"package": "farn.seed_selector.mixin",
 	"compatibilityLevel": "JAVA_8",
 	"client": [
-    "SelectWorldScreenMixin"
+    "SelectWorldScreenMixin",
+    "WorldMixin"
 	],
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  },
 	"injectors": {
 		"defaultRequire": 1
 	}

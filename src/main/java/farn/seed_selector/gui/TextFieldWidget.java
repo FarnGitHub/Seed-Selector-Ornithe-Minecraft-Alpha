@@ -4,7 +4,7 @@ import net.minecraft.client.gui.GuiElement;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.render.TextRenderer;
 
-public class TextField extends GuiElement {
+public class TextFieldWidget extends GuiElement {
 	private final TextRenderer fontRenderer;
 	private final int xPos;
 	private final int yPos;
@@ -15,7 +15,7 @@ public class TextField extends GuiElement {
 	public boolean isFocused = false;
 	public boolean isEnabled = true;
 
-	public TextField(TextRenderer kd2, int i3, int i4, int i5, int i6, String string7) {
+	public TextFieldWidget(TextRenderer kd2, int i3, int i4, int i5, int i6, String string7) {
 		this.fontRenderer = kd2;
 		this.xPos = i3;
 		this.yPos = i4;
